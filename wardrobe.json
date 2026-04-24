@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Cotton T-shirt",
+    "category": "top",
+    "material": "cotton",
+    "warmth": 1,
+    "formality": 2,
+    "color": "white",
+    "waterproof": false,
+    "windproof": false,
+    "tags": ["casual", "summer"],
+    "seasons": ["summer", "spring"]
+  },
+  {
+    "id": 2,
+    "name": "Merino Sweater",
+    "category": "top",
+    "material": "wool",
+    "warmth": 3,
+    "formality": 3,
+    "color": "grey",
+    "waterproof": false,
+    "windproof": true,
+    "tags": ["autumn", "winter"],
+    "seasons": ["autumn", "winter", "spring"]
+  },
+  {
+    "id": 3,
+    "name": "Down Jacket",
+    "category": "outerwear",
+    "material": "down",
+    "warmth": 5,
+    "formality": 3,
+    "color": "black",
+    "waterproof": true,
+    "windproof": true,
+    "tags": ["cold", "rainy"],
+    "seasons": ["winter"]
+  },
+  {
+    "id": 4,
+    "name": "Shell Jacket",
+    "category": "outerwear",
+    "material": "nylon",
+    "warmth": 2,
+    "formality": 3,
+    "color": "navy",
+    "waterproof": true,
+    "windproof": true,
+    "tags": ["windy", "rainy"],
+    "seasons": ["all"]
+  },
+  {
+    "id": 5,
+    "name": "Chinos",
+    "category": "bottom",
+    "material": "cotton",
+    "warmth": 2,
+    "formality": 3,
+    "color": "khaki",
+    "waterproof": false,
+    "windproof": false,
+    "tags": ["casual", "smart"],
+    "seasons": ["spring", "summer", "autumn"]
+  },
+  {
+    "id": 6,
+    "name": "Wool Trousers",
+    "category": "bottom",
+    "material": "wool",
+    "warmth": 4,
+    "formality": 4,
+    "color": "grey",
+    "waterproof": false,
+    "windproof": false,
+    "tags": ["formal", "cold"],
+    "seasons": ["autumn", "winter"]
+  },
+  {
+    "id": 7,
+    "name": "White Sneakers",
+    "category": "footwear",
+    "material": "leather",
+    "warmth": 1,
+    "formality": 2,
+    "color": "white",
+    "waterproof": false,
+    "windproof": false,
+    "tags": ["casual"],
+    "seasons": ["all"]
+  },
+  {
+    "id": 8,
+    "name": "Chelsea Boots",
+    "category": "footwear",
+    "material": "leather",
+    "warmth": 3,
+    "formality": 4,
+    "color": "brown",
+    "waterproof": false,
+    "windproof": false,
+    "tags": ["formal", "winter"],
+    "seasons": ["autumn", "winter"]
+  }
+]
+

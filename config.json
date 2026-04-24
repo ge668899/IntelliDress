@@ -1,0 +1,9 @@
+{
+    "default_style": "minimalist",
+    "temperature_unit": "C",
+    "language": "zh",
+    "theme": "light",
+    "last_city": "Sydney",
+    "last_mode": "1",
+    "version": "1.0"
+}
